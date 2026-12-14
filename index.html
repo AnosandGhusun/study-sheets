@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الملخصات الدراسية</title>
+<style>
+  body { margin: 0; font-family: system-ui, "Segoe UI", Tahoma, sans-serif; background: #f5f1e8; color: #1e4b3a; }
+  header { text-align: center; padding: 24px 16px 8px; }
+  h1 { margin: 0 0 6px; font-size: 26px; }
+  .sub { color: #8a857a; font-size: 14px; }
+  .btns { text-align: center; margin: 14px 0 18px; }
+  .btn { display: inline-block; padding: 10px 22px; margin: 4px; border-radius: 8px;
+         background: #1e4b3a; color: #fff; text-decoration: none; font-weight: 700; }
+  .btn.alt { background: #b08d4f; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 12px 30px; }
+  iframe { width: 100%; height: 80vh; border: 1px solid #d9cbaa; border-radius: 10px; background: #fff; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-top: 22px; }
+  .gallery a { display: block; background: #fff; border: 1px solid #d9cbaa; border-radius: 10px; overflow: hidden; }
+  .gallery img { width: 100%; display: block; }
+  h2 { text-align: center; margin: 28px 0 6px; font-size: 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>الملخصات الدراسية</h1>
+  <div class="sub">١٠ صفحات — سكشن الموارد ثم المواضيع الأخرى</div>
+</header>
+<div class="btns">
+  <a class="btn" href="resources.pdf" download>تحميل الـ PDF</a>
+  <a class="btn alt" href="resources.pdf" target="_blank">فتح الـ PDF في صفحة جديدة</a>
+</div>
+<div class="wrap">
+  <iframe src="resources.pdf" title="الملخصات الدراسية PDF"></iframe>
+  <h2>الصور</h2>
+  <div class="gallery">
+    <a href="images/resources_1_water_tests.png"><img src="images/resources_1_water_tests.png" alt="صفحة ١"></a>
+    <a href="images/resources_2_chloride.png"><img src="images/resources_2_chloride.png" alt="صفحة ٢"></a>
+    <a href="images/resources_3_alkalinity.png"><img src="images/resources_3_alkalinity.png" alt="صفحة ٣"></a>
+    <a href="images/resources_4_ca_mg.png"><img src="images/resources_4_ca_mg.png" alt="صفحة ٤"></a>
+    <a href="images/resources_5_salt_problems_part1.png"><img src="images/resources_5_salt_problems_part1.png" alt="صفحة ٥"></a>
+    <a href="images/resources_6_salt_problems_part2.png"><img src="images/resources_6_salt_problems_part2.png" alt="صفحة ٦"></a>
+    <a href="images/resources_minerals.png"><img src="images/resources_minerals.png" alt="صفحة ٧"></a>
+    <a href="images/resources_chemistry_terms.png"><img src="images/resources_chemistry_terms.png" alt="صفحة ٨"></a>
+    <a href="images/resources_contour_maps.png"><img src="images/resources_contour_maps.png" alt="صفحة ٩"></a>
+    <a href="images/resources_landforms.png"><img src="images/resources_landforms.png" alt="صفحة ١٠"></a>
+  </div>
+</div>
+</body>
+</html>
